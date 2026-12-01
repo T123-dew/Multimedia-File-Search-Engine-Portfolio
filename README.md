@@ -56,10 +56,6 @@ Multimedia-File-Search-Engine/
     └── pom.xml
 ```
 
-## Project Screenshots
-
-Screenshots of the application will be added here.
-
 ## Repository Information
 
 This repository is a public portfolio presentation of the project.
