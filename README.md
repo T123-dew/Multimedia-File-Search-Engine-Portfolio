@@ -6,7 +6,7 @@ This project provides a centralized platform where users can upload, organize, s
 
 ## Key Features
 
-- **User Login** – Access the application through a login interface.
+- **Dashboard** – View an overview of stored files, file types, and recent uploads.
 - **Multimedia File Upload** – Upload and manage multimedia files.
 - **File Search** – Search for uploaded files.
 - **PDF Text Search** – Search for content within PDF documents.
