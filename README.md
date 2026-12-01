@@ -71,3 +71,23 @@ The actual application source code is maintained separately in a private reposit
 **T123-dew**
 
 GitHub: https://github.com/T123-dew
+
+## Project Screenshots
+
+### 1. Upload File
+![Upload File](01-upload-file.jpeg)
+
+### 2. Manage Books
+![Manage Books](02-manage-books.jpeg)
+
+### 3. Add New Book
+![Add New Book](03-add-new-book.jpeg)
+
+### 4. All Files
+![All Files](04-all-files.jpeg)
+
+### 5. Search Results
+![Search Results](05-search-results.jpeg)
+
+### 6. Dashboard
+![Dashboard](06-dashboard.jpeg)
